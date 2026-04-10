@@ -1,0 +1,34 @@
+{
+  "name": "noto-color-emoji-flags",
+  "version": "1.0.0",
+  "description": "Noto Color Emoji subset containing only country flag emojis (700KB COLR vector). Fixes missing flags on Windows/Chromium.",
+  "license": "OFL-1.1",
+  "author": "Ali Malekpour",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/malekpour/noto-color-emoji-flags.git"
+  },
+  "keywords": [
+    "emoji",
+    "flags",
+    "noto",
+    "color-emoji",
+    "country-flags",
+    "windows",
+    "chromium",
+    "font",
+    "webfont",
+    "polyfill"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.css",
+    "./font": "./dist/noto-color-emoji-flags.woff2"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "bash build.sh"
+  }
+}

@@ -1,0 +1,8 @@
+/* Noto Color Emoji flags only (COLR vector subset, ~800KB) */
+@font-face {
+  font-family: 'Noto Color Emoji Flags';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url('./noto-color-emoji-flags.woff2') format('woff2');
+}
